@@ -1,0 +1,64 @@
+<qd-dialog data-test-id="e2e-fullscreen-container-complaint">
+  <qd-dialog-action>
+    <qd-button-grid>
+      <button
+        data-test-id="e2e-btn-cancel-complaints-dialog"
+        qdButton
+        qdButtonLink
+        color="secondary"
+        (click)="closeDialog()"
+      >
+        {{ "i18n.prezius.validation.complaints.form.cancel" | translate }}
+      </button>
+      <button
+        data-test-id="e2e-btn-submit-complaints-dialog"
+        qdButton
+        type="submit"
+        color="primary"
+        (click)="submitForm()"
+        [disabled]="!form.valid"
+      >
+        {{ "i18n.prezius.validation.complaints.form.submit" | translate }}
+      </button>
+    </qd-button-grid>
+  </qd-dialog-action>
+  <qd-section [config]="complaintSectionConfig">
+    <form [formGroup]="form" [qdColumn]="4" [qdColumns]="4">
+      <qd-radio-buttons
+        data-test-id="e2e-radio-btn-complaints-immediate-compliance"
+        formControlName="immediateCompliance"
+        [config]="immediateComplianceRadioButtonsConfig"
+        [qdColumn]="4"
+      >
+      </qd-radio-buttons>
+      <qd-input
+        data-test-id="e2e-input-complaints-contested-batch-count"
+        formControlName="contestedBatchCount"
+        [config]="contestedBatchCountInputConfig"
+        [qdColumn]="2"
+      >
+      </qd-input>
+      <qd-input
+        data-test-id="e2e-input-complaints-contested-piece-count"
+        formControlName="contestedPieceCount"
+        [config]="contestedPieceCountInputConfig"
+        [qdColumn]="2"
+      >
+      </qd-input>
+      <qd-input
+        data-test-id="e2e-input-complaints-complaint-control-fee-hours"
+        formControlName="complaintControlFeeHours"
+        [config]="complaintControlFeeHoursInputConfig"
+        [qdColumn]="4"
+      >
+      </qd-input>
+      <qd-textarea
+        data-test-id="e2e-textarea-complaints-description"
+        formControlName="description"
+        [config]="descriptionInputConfig"
+        [qdColumn]="4"
+      >
+      </qd-textarea>
+    </form>
+  </qd-section>
+</qd-dialog>

@@ -1,0 +1,54 @@
+spring:
+  application:
+    name: prezius-validation-scs
+  datasource:
+    type: com.zaxxer.hikari.HikariDataSource
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      schema: ${spring.jpa.properties.hibernate.default_schema}
+      maximum-pool-size: 10
+      pool-name: hikari-cp-${spring.application.name}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        order_by.default_null_ordering: last
+        default_schema: data
+    show-sql: false
+    open-in-view: false
+  flyway:
+    enabled: true
+    schema: ${spring.jpa.properties.hibernate.default_schema}
+
+server:
+  servlet:
+    context-path: /prezius-validation
+
+frontend:
+  clientId: prezius-validation-ui
+  redirectUrl: ${frontend.applicationUrl}/redirect
+  authority: ${jeap.security.oauth2.resourceserver.authorization-server.issuer}
+  tokenAwarePatterns:
+    - '${server.servlet.context-path}/api/.*'
+    - '${server.servlet.context-path}/ui-api/.*'
+
+prezius:
+  application-id: 81
+  business-partner-role: ZKH16
+
+adapter:
+  notification:
+    application-id: 81
+    business-partner-role: ZKH16
+    order-application-url: ${prezius.order.application-url}
+  prezius:
+    client-id: "prezius-validation-scs"
+    order:
+      client-id: ${adapter.prezius.client-id}
+    input:
+      client-id: ${adapter.prezius.client-id}
+
+# TLS enabled only for AWS
+jeap.web.tls.enabled: false

@@ -1,0 +1,65 @@
+<qd-dialog data-test-id="e2e-fullscreen-container-material-exams">
+  <qd-dialog-action>
+    <qd-button-grid>
+      <button
+        data-test-id="e2e-btn-cancel-material-exams-dialog"
+        qdButton
+        qdButtonLink
+        color="secondary"
+        (click)="closeDialog()"
+      >
+        {{ "i18n.prezius.validation.materialExams.form.cancel" | translate }}
+      </button>
+      <button
+        data-test-id="e2e-btn-submit-material-exams-dialog"
+        qdButton
+        type="submit"
+        color="primary"
+        (click)="submitForm()"
+        [disabled]="!form.valid"
+      >
+        {{ "i18n.prezius.validation.materialExams.form.submit" | translate }}
+      </button>
+    </qd-button-grid>
+  </qd-dialog-action>
+
+  <qd-section [config]="materialExamConfig">
+    <form [formGroup]="form" [qdColumn]="4" [qdColumns]="4">
+      <qd-input
+        data-test-id="e2e-input-material-exams-screen-testing-count"
+        formControlName="screeningTestCount"
+        [config]="screeningTestCountInputConfig"
+        [qdColumn]="2"
+      >
+      </qd-input>
+      <qd-radio-buttons
+        data-test-id="e2e-radio-btn-exams-exam-count"
+        formControlName="status"
+        [config]="statusRadioButtonsConfig"
+        [qdColumn]="2"
+      >
+      </qd-radio-buttons>
+      <qd-radio-buttons
+        data-test-id="e2e-radio-btn-material-exams-destructive-analysis-required"
+        formControlName="destructiveAnalysisRequired"
+        [config]="destructiveAnalysisRequiredRadioButtonsConfig"
+        [qdColumn]="2"
+      >
+      </qd-radio-buttons>
+      <qd-radio-buttons
+        data-test-id="e2e-radio-btn-material-exams-certificate-required"
+        formControlName="certificateRequiredByEmployee"
+        [config]="certificateRequiredByEmployeeRadioButtonsConfig"
+        [qdColumn]="4"
+      >
+      </qd-radio-buttons>
+      <qd-textarea
+        data-test-id="e2e-textarea-material-exams-comments"
+        formControlName="comments"
+        [config]="commentsInputConfig"
+        [qdColumn]="4"
+      >
+      </qd-textarea>
+    </form>
+  </qd-section>
+</qd-dialog>

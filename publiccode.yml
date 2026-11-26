@@ -1,0 +1,41 @@
+publiccodeYmlVersion: 0.4.0
+name: prezius-validation-scs
+url: https://github.com/bazg-admin-ch/prezius-validation-scs
+softwareVersion: "1.4.0"
+platforms:
+  - web
+categories:
+  - business-process-management
+developmentStatus: stable
+softwareType: standalone/web
+description:
+  en:
+    shortDescription: Formal and material examination workflows for precious-metal control order positions.
+    longDescription: >-
+      Prezius Validation records formal and material examinations of order positions in
+      the Swiss Federal Office for Customs and Border Security's precious-metal control
+      processes. Staff can maintain examination results, validation status and complaints,
+      including contested piece counts. The service associates this information with
+      orders and positions, tracks uploaded certificates and exchanges updates with other
+      Prezius components. A web interface supports the examination workflow.
+    features:
+      - Record formal and material examination results for order positions
+      - Maintain validation status, complaints and contested piece counts
+      - Track uploaded certificates for validation workflows
+legal:
+  license: Apache-2.0
+  mainCopyrightOwner: Bundesamt für Zoll und Grenzsicherheit BAZG
+  repoOwner: Bundesamt für Zoll und Grenzsicherheit BAZG
+maintenance:
+  type: internal
+  contacts:
+    - name: ALVA
+      email: alva@bazg.admin.ch
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - de
+    - fr
+    - it
+    - en
+releaseDate: "2026-11-24"

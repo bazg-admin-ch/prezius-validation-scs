@@ -1,0 +1,240 @@
+{
+  "i18n.application.title": "Prezius",
+  "i18n.application.organization.name": "Bundesamt für Informatik und Telekommunikation",
+  "i18n.application.processHeader.submit": "Auftrag übermitteln",
+  "i18n.application.version": "Version",
+  "ERROR": {
+    "TRANSPORT_COCKPIT_PERSISTENCE_ERROR": "In der Datenbank ist ein Fehler aufgetreten",
+    "TRANSPORT_COCKPIT_VALIDATION_ERROR": "Ungültige Eingabe",
+    "ACCESS_FORBIDDEN": "Sie haben keine Berechtigung für diese Aktion"
+  },
+  "i18n.forbidden": {
+    "noAccess": "Kein Zugriff",
+    "infos": "Informationen zur Registrierung:",
+    "link": "https://www.bazg.admin.ch/bazg/de/home/services/services-firmen/edelmetallkontrolle/prezius.html"
+  },
+  "i18n.prezius.validation": {
+    "order": "Auftrag {{orderBusinessId}}",
+    "validations": {
+      "title": "Validierung",
+      "tab_title": "Validierung",
+      "table": {
+        "title": "Validierungen",
+        "status": "Konform",
+        "status.ONGOING": "Ausstehend",
+        "status.CONFORM": "Konform",
+        "status.NOT_CONFORM": "Nicht konform",
+        "controlSampleCount": "Anzahl Kontrollproben",
+        "orderLinkText": "Analyseauftrag",
+        "positionNumber": "Pos",
+        "certificateCheckStatus": "Zertifikatsprüfung",
+        "empty.content": "Keine Daten vorhanden"
+      },
+      "form": {
+        "title": "Prüfungsdaten",
+        "status": {
+          "label": "Konform",
+          "hint": "Hilfe Beschreibung",
+          "options": {
+            "CONFORM": "Ja",
+            "NOT_CONFORM": "Nein"
+          }
+        },
+        "controlSampleCount": {
+          "label": "Anzahl Kontrollproben",
+          "hint": "Hilfe Beschreibung"
+        },
+        "position": "Position",
+        "secondaryActions": {
+          "edit": "Bearbeiten"
+        },
+        "comments": {
+          "label": "Beobachtungen",
+          "hint": "Hilfe Beschreibung"
+        },
+        "cancel": "Abbrechen",
+        "submit": "Speichern"
+      }
+    },
+    "exams": {
+      "title": "Prüfung",
+      "tab_title": "Prüfung"
+    },
+    "formalExams": {
+      "title": "Formelle Prüfung",
+      "position": "Position",
+      "table": {
+        "title": "Formelle Prüfung",
+        "status": "Konform",
+        "status.ONGOING": "Ausstehend",
+        "status.CONFORM": "Konform",
+        "status.NOT_CONFORM": "Nicht konform",
+        "examCount": "Anzahl Prüfungen",
+        "responsibilityMark": "Verantwortlichkeitsmarke",
+        "positionNumber": "Pos",
+        "empty.content": "Keine Daten vorhanden"
+      },
+      "form": {
+        "title": "Prüfungsdaten",
+        "status": {
+          "label": "Konform",
+          "hint": "Hilfe Beschreibung",
+          "options": {
+            "CONFORM": "Ja",
+            "NOT_CONFORM": "Nein"
+          }
+        },
+        "examCount": {
+          "label": "Anzahl Prüfungen",
+          "hint": "Hilfe Beschreibung"
+        },
+        "responsibilityMark": "Verantwortlichkeitsmarke",
+        "positionNumber": "Pos",
+        "comments": {
+          "label": "Beobachtungen",
+          "hint": "Hilfe Beschreibung"
+        },
+        "secondaryActions": {
+          "edit": "Bearbeiten"
+        },
+        "cancel": "Abbrechen",
+        "submit": "Speichern"
+      }
+    },
+    "materialExams": {
+      "title": "Materielle Prüfung",
+      "position": "Position",
+      "recommended": "Empfohlen",
+      "table": {
+        "title": "Materielle Prüfung",
+        "status": "Konform",
+        "status.ONGOING": "Ausstehend",
+        "status.CONFORM": "Konform",
+        "status.NOT_CONFORM": "Nicht konform",
+        "positionNumber": "Pos",
+        "screeningTestCount": "Materielle Prüfung (zerstörungsfrei)",
+        "analysisRequired": "Analysen",
+        "empty.content": "Keine Daten vorhanden"
+      },
+      "form": {
+        "title": "Prüfungsdaten",
+        "status": {
+          "label": "Konform",
+          "hint": "Hilfe Beschreibung",
+          "options": {
+            "CONFORM": "Ja",
+            "NOT_CONFORM": "Nein"
+          }
+        },
+        "certificateRequiredByEmployee": {
+          "label": "Zertifikat verlangen",
+          "options": {
+            "yes": "Ja",
+            "no": "Nein"
+          }
+        },
+        "screeningTestCount": {
+          "label": "Anzahl zerstörungsfreier Prüfungen (ED-XRF)"
+        },
+        "analysisRequired": {
+          "label": "Zerstörende Analysen benötigt (Probenahme)",
+          "options": {
+            "yes": "Ja",
+            "no": "Nein"
+          }
+        },
+        "comments": {
+          "label": "Beobachtungen"
+        },
+        "positionNumber": "Pos",
+        "secondaryActions": {
+          "edit": "Bearbeiten"
+        },
+        "cancel": "Abbrechen",
+        "submit": "Speichern"
+      }
+    },
+    "complaints": {
+      "title": "Beanstandungen",
+      "position": "Position",
+      "tab_title": "Beanstandungen",
+      "table": {
+        "title": "Beanstandungen",
+        "positionNumber": "Pos",
+        "contestedBatchCount": "Lose",
+        "contestedPieceCount": "Stücke",
+        "formalExamStatus": "Formelle Prüfung",
+        "formalExamStatus.ONGOING": "Ausstehend",
+        "formalExamStatus.CONFORM": "Konform",
+        "formalExamStatus.NOT_CONFORM": "Nicht konform",
+        "materialExamStatus": "Materielle Prüfung",
+        "materialExamStatus.ONGOING": "Ausstehend",
+        "materialExamStatus.CONFORM": "Konform",
+        "materialExamStatus.NOT_CONFORM": "Nicht konform",
+        "validationStatus": "Validierung",
+        "validationStatus.ONGOING": "Ausstehend",
+        "validationStatus.CONFORM": "Konform",
+        "validationStatus.NOT_CONFORM": "Nicht konform",
+        "immediateCompliance": "Sofortige Inordnungstellung",
+        "immediateCompliance.null": "Ausstehend",
+        "immediateCompliance.true": "Ja",
+        "immediateCompliance.false": "Keine Punzierung",
+        "documentCount": "Dokumente",
+        "secondaryActions": {
+          "documents": "Dokumente"
+        },
+        "empty.content": "Keine Daten vorhanden"
+      },
+      "form": {
+        "title": "Beanstandung",
+        "immediateCompliance": {
+          "label": "Sofortige Inordnungstellung",
+          "hint": "Sofortige Inordnungstellung",
+          "options": {
+            "true": "Ja",
+            "false": "Keine Punzierung"
+          }
+        },
+        "contestedBatchCount": {
+          "label": "Lose",
+          "hint": ""
+        },
+        "contestedPieceCount": {
+          "label": "Stücke",
+          "hint": ""
+        },
+        "complaintControlFeeHours": {
+          "label": "Kontrollkosten aus Grund Beanstandung",
+          "hint": "Zeit [Stunden ± 0.25]"
+        },
+        "description": {
+          "label": "Beschreibung",
+          "hint": ""
+        },
+        "submit": "Speichern",
+        "cancel": "Abbrechen"
+      }
+    },
+    "qrScanDialog": {
+      "title": "Auftrag QR Code scannen",
+      "cancel": "Abbrechen",
+      "submit": "OK",
+      "scannedText": {
+        "label": "Auftrag/Position ID",
+        "hint": "Scannen Sie den QR Code auf dem Auftrag"
+      },
+      "errorDialog": {
+        "submitError": "Fehler beim Laden der Auftragsdaten"
+      }
+    }
+  },
+  "i18n.navigation.preziusInfo": "Prezius Info",
+  "i18n.navigation.application": "Gesuche",
+  "i18n.navigation.matchmaking": "Matchmaking",
+  "i18n.navigation.invoices": "Rechnungen",
+  "i18n.navigation.reporting": "Reporting",
+  "i18n.navigation.orders": "Aufträge",
+  "i18n.navigation.validations": "Validierungen",
+  "i18n.navigation.protocols": "Protokolle",
+  "i18n.navigation.audit": "Audit"
+}

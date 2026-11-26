@@ -1,0 +1,243 @@
+{
+  "i18n.application.title": "Prezius",
+  "i18n.application.organization.name": "Federal Office of Information Technology, Systems and Telecommunication",
+  "i18n.application.processHeader.submit": "Transmit order",
+  "ERROR": {
+    "TRANSPORT_COCKPIT_PERSISTENCE_ERROR": "An error has occurred in the database",
+    "TRANSPORT_COCKPIT_VALIDATION_ERROR": "Invalid data entry",
+    "ACCESS_FORBIDDEN": "You do not have the permissions for this action"
+  },
+  "i18n.forbidden": {
+    "noAccess": "No access",
+    "infos": "Informations about the registration:",
+    "link": "https://www.bazg.admin.ch/bazg/de/home/services/services-firmen/edelmetallkontrolle/prezius.html"
+  },
+  "i18n.prezius.validation": {
+    "validations": {
+      "title": "Validation",
+      "table": {
+        "empty.content": "No data found",
+        "title": "Validations",
+        "status": "Conform",
+        "controlSampleCount": "Number of control assays",
+        "orderLinkText": "Analysis order",
+        "positionNumber": "Pos",
+        "certificateCheckStatus": "Check-Certificate",
+        "status.NOT_CONFORM": "Not conform",
+        "status.ONGOING": "Not started",
+        "status.CONFORM": "Conform"
+      },
+      "tab_title": "Validation",
+      "form": {
+        "title": "Control's data",
+        "status": {
+          "label": "Conform",
+          "options": {
+            "CONFORM": "Yes",
+            "NOT_CONFORM": "No"
+          },
+          "hint": "Help description"
+        },
+        "controlSampleCount": {
+          "label": "Number of control assays",
+          "hint": "Help description"
+        },
+        "comments": {
+          "label": "Observations",
+          "hint": "Help description"
+        },
+        "position": "Position",
+        "secondaryActions": {
+          "edit": "Modify"
+        },
+        "cancel": "Cancel",
+        "submit": "Save"
+      }
+    },
+    "formalExams": {
+      "table": {
+        "status": "Conform",
+        "examCount": "Number of controls",
+        "title": "Formal control",
+        "responsibilityMark": "Responsibility mark",
+        "positionNumber": "Pos",
+        "empty.content": "No data found",
+        "status.NOT_CONFORM": "Not conform",
+        "status.ONGOING": "Not started",
+        "status.CONFORM": "Conform"
+      },
+      "form": {
+        "responsibilityMark": "Responsibility mark",
+        "title": "Control's data",
+        "status": {
+          "label": "Conform",
+          "options": {
+            "CONFORM": "Yes",
+            "NOT_CONFORM": "No"
+          },
+          "hint": "Help description"
+        },
+        "examCount": {
+          "label": "Number of controls",
+          "hint": "Help description"
+        },
+        "comments": {
+          "label": "Observations",
+          "hint": "Help description"
+        },
+        "positionNumber": "Pos",
+        "secondaryActions": {
+          "edit": "Modify"
+        },
+        "cancel": "Cancel",
+        "submit": "Save"
+      },
+      "title": "Formal control",
+      "position": "Position"
+    },
+    "materialExams": {
+      "recommended": "Recommended",
+      "table": {
+        "title": "Material control",
+        "status": "Conform",
+        "positionNumber": "Pos",
+        "screeningTestCount": "Material controls (non destructive)",
+        "analysisRequired": "Analyses",
+        "empty.content": "No data found",
+        "status.NOT_CONFORM": "Not conform",
+        "status.ONGOING": "Not started",
+        "status.CONFORM": "Conform"
+      },
+      "form": {
+        "analysisRequired": {
+          "label": "Destructive analyses required (Sample taking)",
+          "options": {
+            "yes": "Yes",
+            "no": "No"
+          }
+        },
+        "title": "Control's data",
+        "status": {
+          "label": "Conform",
+          "options": {
+            "CONFORM": "Yes",
+            "NOT_CONFORM": "No"
+          },
+          "hint": "Help description"
+        },
+        "certificateRequiredByEmployee": {
+          "label": "Ask for certificate",
+          "options": {
+            "yes": "Yes",
+            "no": "No"
+          },
+          "hint": "Help description"
+        },
+        "screeningTestCount": {
+          "label": "Number of non destructive controls (ED-XRF)",
+          "hint": "Help description"
+        },
+        "comments": {
+          "label": "Observations",
+          "hint": "Help description"
+        },
+        "positionNumber": "Pos",
+        "secondaryActions": {
+          "edit": "Modify"
+        },
+        "cancel": "Cancel",
+        "submit": "Save"
+      },
+      "title": "Material control",
+      "position": "Position"
+    },
+    "order": "Order {{orderBusinessId}}",
+    "exams": {
+      "title": "Control",
+      "tab_title": "Control"
+    },
+    "complaints": {
+      "table": {
+        "materialExamStatus.NOT_CONFORM": "Not conform",
+        "formalExamStatus.NOT_CONFORM": "Not conform",
+        "contestedPieceCount": "Pieces",
+        "formalExamStatus": "Formal control",
+        "formalExamStatus.ONGOING": "Not started",
+        "formalExamStatus.CONFORM": "Conform",
+        "materialExamStatus.CONFORM": "Conform",
+        "immediateCompliance": "Immediate order setting",
+        "immediateCompliance.null": "Not started",
+        "immediateCompliance.false": "No Hallmarking",
+        "title": "Complaints",
+        "positionNumber": "Pos",
+        "contestedBatchCount": "Batchs",
+        "materialExamStatus": "Material control",
+        "materialExamStatus.ONGOING": "Not started",
+        "immediateCompliance.true": "Yes",
+        "documentCount": "Documents",
+        "secondaryActions": {
+          "documents": "Documents"
+        },
+        "empty.content": "No data found",
+        "validationStatus": "Validation",
+        "validationStatus.CONFORM": "Conform",
+        "validationStatus.NOT_CONFORM": "Not conform",
+        "validationStatus.ONGOING": "Not started"
+      },
+      "title": "Complaints",
+      "position": "Position",
+      "tab_title": "Complaints",
+      "form": {
+        "title": "Complaint",
+        "immediateCompliance": {
+          "label": "Immediate order setting",
+          "hint": "Immediate order setting",
+          "options": {
+            "true": "Yes",
+            "false": "No Hallmarking"
+          }
+        },
+        "contestedBatchCount": {
+          "label": "Batchs",
+          "hint": ""
+        },
+        "contestedPieceCount": {
+          "label": "Pieces",
+          "hint": ""
+        },
+        "submit": "Save",
+        "description": {
+          "label": "Description",
+          "hint": ""
+        },
+        "cancel": "Cancel",
+        "complaintControlFeeHours": {
+          "label": "Control costs due to complaint",
+          "hint": "Time [Hours ± 0.25]"
+        }
+      }
+    },
+    "qrScanDialog": {
+      "title": "Scan the QR Code of the order",
+      "cancel": "Cancel",
+      "submit": "OK",
+      "scannedText": {
+        "label": "Order/Position ID",
+        "hint": "Please scan the QR code of the order"
+      },
+      "errorDialog": {
+        "submitError": "Error loading the order data"
+      }
+    }
+  },
+  "i18n.application.version": "Version",
+  "i18n.navigation.preziusInfo": "Prezius Info",
+  "i18n.navigation.application": "Applications",
+  "i18n.navigation.matchmaking": "Matchmaking",
+  "i18n.navigation.invoices": "Invoices",
+  "i18n.navigation.reporting": "Reporting",
+  "i18n.navigation.orders": "Orders",
+  "i18n.navigation.validations": "Validations",
+  "i18n.navigation.protocols": "Protocols",
+  "i18n.navigation.audit": "Audit"
+}

@@ -1,0 +1,70 @@
+openapi: 3.0.1
+info:
+  version: 1.0.0
+  title: Prezius Validation Service
+  description: REST API for Prezius Validation Service
+  contact:
+    name: jEAP
+    url: https://confluence.example.com/display/BLUE/
+    email: jEAP-Community@bit.admin.ch
+externalDocs:
+  description: Blueprint Microservices in Confluence
+  url: https://confluence.example.com/display/JEAP/Blueprint+Microservices
+servers:
+  - url: http://localhost:8082/prezius-validation
+    description: Generated server url
+tags:
+  - name: Service URLs UI API
+    description: The UI API for retrieving URLs of related services
+paths:
+  /ui-api/service-urls:
+    get:
+      summary: Get URLs of related services
+      operationId: getServiceUrls
+      tags:
+        - Service URLs UI API
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ServiceUrlsResponseDto'
+components:
+  schemas:
+    ServiceUrlsResponseDto:
+      type: object
+      properties:
+        preziusOrderServiceBaseUrl:
+          type: string
+          example: "http://localhost:4200/prezius-order/"
+        preziusBillingServiceBaseUrl:
+          type: string
+          example: "http://localhost:4203/prezius-billing/"
+        preziusAnalysisServiceBaseUrl:
+          type: string
+          example: "http://localhost:4269/prezius-analysis/"
+        preziusApplicationServiceBaseUrl:
+          type: string
+          example: "http://localhost:4297/prezius-application/"
+        preziusRegisterServiceBaseUrl:
+          type: string
+          example: "http://localhost:4290/prezius-register/"
+        preziusMatchmakingServiceBaseUrl:
+          type: string
+          example: "http://localhost:4221/prezius-matchmaking/"
+        preziusReportingServiceBaseUrl:
+          type: string
+          example: "http://localhost:4206/prezius-reporting/"
+        preziusAuditServiceBaseUrl:
+          type: string
+          example: "http://localhost:4265/prezius-audit/"
+      required:
+        - preziusOrderServiceBaseUrl
+        - preziusBillingServiceBaseUrl
+        - preziusAnalysisServiceBaseUrl
+        - preziusApplicationServiceBaseUrl
+        - preziusRegisterServiceBaseUrl
+        - preziusMatchmakingServiceBaseUrl
+        - preziusReportingServiceBaseUrl
+        - preziusAuditServiceBaseUrl

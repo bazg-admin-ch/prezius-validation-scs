@@ -1,0 +1,243 @@
+{
+  "i18n.application.title": "Prezius",
+  "i18n.application.organization.name": "Ufficio federale dell'informatica e della telecomunicazione",
+  "i18n.application.processHeader.submit": "Invia domanda",
+  "ERROR": {
+    "TRANSPORT_COCKPIT_PERSISTENCE_ERROR": "Si è prodotto un errore nel database",
+    "TRANSPORT_COCKPIT_VALIDATION_ERROR": "Inserzione non valida",
+    "ACCESS_FORBIDDEN": "Non si dispone dei permessi per questa azione"
+  },
+  "i18n.forbidden": {
+    "noAccess": "Nessun accesso",
+    "infos": "Informazioni relative alla registrazione:",
+    "link": "https://www.bazg.admin.ch/bazg/it/home/services/services-firmen/edelmetallkontrolle/prezius.html"
+  },
+  "i18n.prezius.validation": {
+    "validations": {
+      "title": "Validazione",
+      "form": {
+        "status": {
+          "hint": "Aiuto",
+          "label": "Conforme",
+          "options": {
+            "CONFORM": "Si",
+            "NOT_CONFORM": "No"
+          }
+        },
+        "controlSampleCount": {
+          "hint": "Aiuto",
+          "label": "Numero di saggi di controllo"
+        },
+        "comments": {
+          "label": "Osservazioni",
+          "hint": "Aiuto"
+        },
+        "secondaryActions": {
+          "edit": "Modifica"
+        },
+        "cancel": "Annulla",
+        "submit": "Salva",
+        "title": "Dati di controllo",
+        "position": "Posizione"
+      },
+      "tab_title": "Validazione",
+      "table": {
+        "title": "Validazioni",
+        "status": "Conforme",
+        "controlSampleCount": "Numero di saggi di controllo",
+        "orderLinkText": "Domanda di analisi",
+        "positionNumber": "Pos",
+        "certificateCheckStatus": "Controllo Certificato",
+        "empty.content": "Nessun dati disponibile",
+        "status.NOT_CONFORM": "Non conforme",
+        "status.ONGOING": "In attesa",
+        "status.CONFORM": "Conforme"
+      }
+    },
+    "materialExams": {
+      "recommended": "Raccomandato",
+      "form": {
+        "screeningTestCount": {
+          "hint": "Aiuto",
+          "label": "Numero di controlli non distruttivi (ED-XRF)"
+        },
+        "analysisRequired": {
+          "label": "Analisi destruttivi necessaria (Campionatura)",
+          "options": {
+            "yes": "Si",
+            "no": "No"
+          }
+        },
+        "status": {
+          "hint": "Aiuto",
+          "label": "Conforme",
+          "options": {
+            "CONFORM": "Si",
+            "NOT_CONFORM": "No"
+          }
+        },
+        "certificateRequiredByEmployee": {
+          "hint": "Aiuto",
+          "label": "Richiesta di certificato",
+          "options": {
+            "yes": "Si",
+            "no": "No"
+          }
+        },
+        "comments": {
+          "label": "Osservazioni",
+          "hint": "Aiuto"
+        },
+        "positionNumber": "Pos",
+        "secondaryActions": {
+          "edit": "Modifica"
+        },
+        "cancel": "Annulla",
+        "title": "Dati di controllo",
+        "submit": "Salva"
+      },
+      "title": "Controllo materiale",
+      "position": "Posizione",
+      "table": {
+        "title": "Controllo materiale",
+        "status": "Conforme",
+        "positionNumber": "Pos",
+        "screeningTestCount": "Controlli materiali (non distruttivi)",
+        "analysisRequired": "Analisi",
+        "empty.content": "Nessun dati disponibili",
+        "status.NOT_CONFORM": "Non conforme",
+        "status.ONGOING": "In attesa",
+        "status.CONFORM": "Conforme"
+      }
+    },
+    "formalExams": {
+      "form": {
+        "status": {
+          "hint": "Aiuto",
+          "options": {
+            "CONFORM": "Si",
+            "NOT_CONFORM": "No"
+          },
+          "label": "Conforme"
+        },
+        "examCount": {
+          "hint": "Aiuto",
+          "label": "Numero di controlli"
+        },
+        "comments": {
+          "label": "Osservazioni",
+          "hint": "Aiuto"
+        },
+        "cancel": "Annulla",
+        "submit": "Salva",
+        "title": "Dati di controllo",
+        "responsibilityMark": "Marchio d’artefice",
+        "positionNumber": "Pos",
+        "secondaryActions": {
+          "edit": "Modifica"
+        }
+      },
+      "title": "Controllo formale",
+      "position": "Posizione",
+      "table": {
+        "title": "Controllo formale",
+        "status": "Conforme",
+        "examCount": "Numero di controlli",
+        "responsibilityMark": "Marchio d’artefice",
+        "positionNumber": "Pos",
+        "empty.content": "Nessun dati disponibili",
+        "status.NOT_CONFORM": "Non conforme",
+        "status.ONGOING": "In attesa",
+        "status.CONFORM": "Conforme"
+      }
+    },
+    "exams": {
+      "title": "Controllo",
+      "tab_title": "Controllo"
+    },
+    "order": "Domanda {{orderBusinessId}}",
+    "complaints": {
+      "table": {
+        "materialExamStatus.NOT_CONFORM": "Non conforme",
+        "formalExamStatus.NOT_CONFORM": "Non conforme",
+        "contestedPieceCount": "Pezzi",
+        "immediateCompliance": "Immediata messa in conformità",
+        "formalExamStatus.CONFORM": "Conforme",
+        "materialExamStatus": "Controllo materiale",
+        "materialExamStatus.ONGOING": "In attesa",
+        "materialExamStatus.CONFORM": "Conforme",
+        "immediateCompliance.null": "In attesa",
+        "immediateCompliance.true": "Si",
+        "immediateCompliance.false": "Nessuna punzonatura",
+        "documentCount": "Documenti",
+        "secondaryActions": {
+          "documents": "Documenti"
+        },
+        "empty.content": "Nessun dati disponibili",
+        "title": "Contestazioni",
+        "positionNumber": "Pos",
+        "contestedBatchCount": "Lotti",
+        "formalExamStatus": "Controllo formale",
+        "formalExamStatus.ONGOING": "In attesa",
+        "validationStatus": "Validazione",
+        "validationStatus.ONGOING": "In attesa",
+        "validationStatus.CONFORM": "Conforme",
+        "validationStatus.NOT_CONFORM": "Non conforme"
+      },
+      "form": {
+        "title": "Contestazione",
+        "immediateCompliance": {
+          "label": "Immediata messa in conformità",
+          "hint": "Immediata messa in conformità",
+          "options": {
+            "true": "Si",
+            "false": "Nessuna punzonatura"
+          }
+        },
+        "contestedBatchCount": {
+          "label": "Lotti",
+          "hint": ""
+        },
+        "contestedPieceCount": {
+          "label": "Pezzi",
+          "hint": ""
+        },
+        "submit": "Salva",
+        "description": {
+          "label": "Descrizione",
+          "hint": ""
+        },
+        "cancel": "Annulla",
+        "complaintControlFeeHours": {
+          "label": "Spese di controllo per prodotti contestati",
+          "hint": "Tempo [ore ± 0.25]"
+        }
+      },
+      "title": "Contestazioni",
+      "position": "Posizione",
+      "tab_title": "Contestazioni"
+    },
+    "qrScanDialog": {
+      "scannedText": {
+        "hint": "Scansionare il codice QR sull'ordine",
+        "label": "Domanda/Posizione ID"
+      },
+      "title": "Scansionare il codice QR della domanda",
+      "cancel": "Annulla",
+      "submit": "OK",
+      "errorDialog": {
+        "submitError": "Errore nel caricamento dei dati della domanda"
+      }
+    }
+  },
+  "i18n.application.version": "Versione",
+  "i18n.navigation.preziusInfo": "Informazioni Prezius",
+  "i18n.navigation.application": "Richieste",
+  "i18n.navigation.matchmaking": "Abbinamento",
+  "i18n.navigation.invoices": "Fatture",
+  "i18n.navigation.reporting": "Report",
+  "i18n.navigation.orders": "Ordini",
+  "i18n.navigation.validations": "Validazioni",
+  "i18n.navigation.protocols": "Protocolli",
+  "i18n.navigation.audit": "Audit"
+}

@@ -1,0 +1,47 @@
+<qd-dialog data-test-id="e2e-fullscreen-container-validation">
+  <qd-dialog-action>
+    <qd-button-grid>
+      <button
+        data-test-id="e2e-btn-cancel-validation-dialog"
+        qdButton
+        qdButtonLink
+        color="secondary"
+        (click)="closeDialog()"
+      >
+        {{ "i18n.prezius.validation.validations.form.cancel" | translate }}
+      </button>
+      <button
+        data-test-id="e2e-btn-submit-validation-dialog"
+        qdButton
+        type="submit"
+        color="primary"
+        (click)="submitForm()"
+        [disabled]="!form.valid"
+      >
+        {{ "i18n.prezius.validation.validations.form.submit" | translate }}
+      </button>
+    </qd-button-grid>
+  </qd-dialog-action>
+  <qd-section [config]="controlDataSectionConfig">
+    <form [formGroup]="form" [qdColumn]="4" [qdColumns]="4">
+      <qd-input
+        data-test-id="e2e-input-validation-control-sample-count"
+        formControlName="controlSampleCount"
+        [config]="controlSampleCountInputConfig"
+        [qdColumn]="2"
+      ></qd-input>
+      <qd-radio-buttons
+        data-test-id="e2e-radio-btn-validation-status"
+        formControlName="status"
+        [config]="statusRadioButtonsConfig"
+        [qdColumn]="2"
+      ></qd-radio-buttons>
+      <qd-textarea
+        data-test-id="e2e-textarea-validation-comments"
+        formControlName="comments"
+        [config]="commentsInputConfig"
+        [qdColumn]="4"
+      ></qd-textarea>
+    </form>
+  </qd-section>
+</qd-dialog>

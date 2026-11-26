@@ -1,0 +1,1 @@
+ALTER TABLE material_exam DROP COLUMN IF EXISTS analysis_count;

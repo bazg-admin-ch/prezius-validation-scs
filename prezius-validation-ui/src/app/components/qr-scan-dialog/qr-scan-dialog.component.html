@@ -1,0 +1,27 @@
+<qd-dialog>
+  <form [formGroup]="form" [qdColumn]="4" [qdColumns]="2">
+    <qd-input
+      data-test-id="e2e-input-validation-scanned-text"
+      formControlName="scannedText"
+      [config]="scanInputConfig"
+      [qdColumn]="4"
+      (keyup.enter)="submit()"
+    ></qd-input>
+  </form>
+
+  <qd-dialog-action>
+    <button data-test-id="e2e-btn-cancel-validation-qr-scan-dialog" qdButton type="button" (click)="cancel()">
+      {{ "i18n.prezius.validation.qrScanDialog.cancel" | translate }}
+    </button>
+    <button
+      data-test-id="e2e-btn-submit-validation-qr-scan-dialog"
+      qdButton
+      type="submit"
+      color="primary"
+      (click)="submit()"
+      [disabled]="!form.valid"
+    >
+      {{ "i18n.prezius.validation.qrScanDialog.submit" | translate }}
+    </button>
+  </qd-dialog-action>
+</qd-dialog>

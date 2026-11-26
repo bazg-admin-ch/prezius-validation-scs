@@ -1,0 +1,8 @@
+<qd-dialog>
+  <div>
+    {{ dialogData.message.i18n | translate }}
+  </div>
+  <qd-dialog-action>
+    <button data-test-id="e2e-btn-info-dialog-ok" qdButton type="submit" color="primary" (click)="close()">OK</button>
+  </qd-dialog-action>
+</qd-dialog>

@@ -1,0 +1,1 @@
+ALTER TABLE prezius_complaint ADD COLUMN description VARCHAR;

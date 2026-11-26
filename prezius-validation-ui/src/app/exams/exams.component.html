@@ -1,0 +1,48 @@
+<qd-page [config]="examConfig$ | async">
+  <qd-section>
+    <qd-page-tabs #qdPageTabs [config]="tabsConfig">
+      <!-- Formal & Material exams tab -->
+      <qd-page-tab #examsTab [config]="examsTabConfig" [formGroup]="formGroup" data-test-id="e2e-tab-examination">
+        <qd-section [config]="formalExamConfig">
+          <qd-table
+            data-test-id="e2e-table-formal-examination"
+            [config]="formalExamTableConfig"
+            [data]="formalExamsTableData | async"
+          ></qd-table>
+        </qd-section>
+        <qd-section [config]="materialExamConfig">
+          <qd-table
+            data-test-id="e2e-table-material-examination"
+            [config]="materialExamTableConfig"
+            [data]="materialExamsTableData | async"
+          ></qd-table>
+        </qd-section>
+      </qd-page-tab>
+      <!-- Validations tab -->
+      <qd-page-tab
+        #validationsTab
+        [config]="validationsTabConfig"
+        [formGroup]="formGroup"
+        data-test-id="e2e-tab-validation"
+      >
+        <qd-section [config]="validationConfig">
+          <qd-table
+            data-test-id="e2e-table-validation"
+            [config]="validationTableConfig"
+            [data]="validationsTableData | async"
+          ></qd-table>
+        </qd-section>
+      </qd-page-tab>
+      <!-- Complaints tab -->
+      <qd-page-tab #complaintsTab *ngIf="showComplaintTab" [config]="complaintsTabConfig" [formGroup]="formGroup">
+        <qd-section [config]="complainConfig">
+          <qd-table
+            data-test-id="e2e-table-complaint"
+            [config]="complaintTableConfig"
+            [data]="complaintTableData | async"
+          ></qd-table>
+        </qd-section>
+      </qd-page-tab>
+    </qd-page-tabs>
+  </qd-section>
+</qd-page>

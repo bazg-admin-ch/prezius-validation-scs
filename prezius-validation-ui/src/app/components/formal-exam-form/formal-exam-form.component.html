@@ -1,0 +1,55 @@
+<qd-dialog data-test-id="e2e-fullscreen-container-formal-exams">
+  <qd-dialog-action>
+    <qd-button-grid>
+      <button
+        data-test-id="e2e-btn-cancel-formal-exams-dialog"
+        qdButton
+        qdButtonLink
+        color="secondary"
+        (click)="closeDialog()"
+      >
+        {{ "i18n.prezius.validation.formalExams.form.cancel" | translate }}
+      </button>
+      <button
+        data-test-id="e2e-btn-submit-formal-exams-dialog"
+        qdButton
+        type="submit"
+        color="primary"
+        (click)="submitForm()"
+        [disabled]="!form.valid"
+      >
+        {{ "i18n.prezius.validation.formalExams.form.submit" | translate }}
+      </button>
+    </qd-button-grid>
+  </qd-dialog-action>
+  <qd-section [config]="controlConfig">
+    <form [formGroup]="form" [qdColumn]="4" [qdColumns]="4">
+      <qd-input
+        data-test-id="e2e-input-formal-exams-exams-count"
+        formControlName="examCount"
+        [config]="examCountInputConfig"
+        [qdColumn]="2"
+      ></qd-input>
+      <qd-radio-buttons
+        data-test-id="e2e-radio-btn-formal-exams-status"
+        formControlName="status"
+        [config]="statusRadioButtonsConfig"
+        [qdColumn]="2"
+      ></qd-radio-buttons>
+      <qd-textarea
+        data-test-id="e2e-textarea-formal-exams-comments"
+        formControlName="comments"
+        [config]="commentsInputConfig"
+        [qdColumn]="4"
+      ></qd-textarea>
+    </form>
+  </qd-section>
+  <qd-section [config]="markConfig">
+    <qd-image
+      data-test-id="e2e-image-responsibility-mark-formal-exams"
+      [primarySrc]="responsibilityMarkImgUrl"
+      [primaryAlt]="'i18n.prezius.validation.formalExams.form.responsibilityMark' | translate"
+      class="responsibility-mark-image"
+    ></qd-image>
+  </qd-section>
+</qd-dialog>
