@@ -14,6 +14,10 @@ Use Java 25, Maven and Node.js 22 with npm. Run `mvn verify` from the repository
 
 Builds require access to the configured artifact repositories. Configure database, messaging, authentication and connected order and document services before starting the executable backend JAR. The published source does not include a complete deployment environment.
 
+## Contributions
+
+This repository is published for transparency. We do not accept contributions from the public. See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution policy.
+
 ## License
 
 Licensed under the [Apache License 2.0](LICENSE).
